@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marlon Lima · O Tear — Agentes de IA & Metodologia TEAR</title>
+  <meta name="description" content="Links oficiais de Marlon Lima e da O Tear: operação com agentes de IA em 14 dias, Diagnóstico Engrenagem TEAR interativo, canal no YouTube e contato no WhatsApp.">
+  <meta name="theme-color" content="#f5f3ed">
+  <link rel="icon" type="image/png" href="assets/favicon-64.png">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Marlon Lima · O Tear — Agentes de IA & Metodologia TEAR">
+  <meta property="og:description" content="Tire sua empresa do modo artesanal. Coloque agentes de IA rodando em 14 dias.">
+  <meta property="og:url" content="https://bio.otear.com.br/">
+  <meta property="og:image" content="assets/hero-otear-equipe.jpg">
+
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-T6NHZRNZ');</script>
+  <!-- End Google Tag Manager -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --font: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+      --paper: #f5f3ed;
+      --card-bg: #fbfaf6;
+      --white: #ffffff;
+      --ink: #24271f;
+      --muted: #5d6255;
+      --green: #506333;
+      --green-hover: #394927;
+      --green-soft: rgba(80, 99, 51, 0.10);
+      --lime: #c2d49e;
+      --lime-hover: #d3e2b5;
+      --dark: #191e16;
+      --panel: #242c1f;
+      --line: #dcded3;
+      --line-strong: #c8cbbd;
+      --line-dark: #35412d;
+      --muted-dark: #c4cab9;
+      --shadow-card: 0 10px 30px rgba(25, 30, 22, 0.06), 0 1px 2px rgba(25, 30, 22, 0.04);
+      --shadow-card-hover: 0 18px 42px rgba(25, 30, 22, 0.12), 0 2px 6px rgba(25, 30, 22, 0.05);
+      --shadow-featured: 0 18px 44px rgba(25, 30, 22, 0.22);
+      --radius-card: 24px;
+      --radius-cover: 16px;
+    }
+
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font);
+      background-color: var(--paper);
+      background-image:
+        radial-gradient(circle at 12% 0%, rgba(194, 212, 158, 0.28) 0%, transparent 42%),
+        radial-gradient(circle at 92% 100%, rgba(80, 99, 51, 0.08) 0%, transparent 45%);
+      color: var(--ink);
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 52px 24px 64px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 34px;
+    }
+
+    /* Profile Header (Bento / Editorial Style) */
+    .profile {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 18px;
+    }
+
+    .profile-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .avatar-wrap {
+      position: relative;
+      width: 132px;
+      height: 132px;
+      border-radius: 50%;
+      padding: 4px;
+      background: linear-gradient(145deg, #ffffff 0%, #dcded3 100%);
+      box-shadow: 0 12px 30px rgba(25, 30, 22, 0.14);
+      flex-shrink: 0;
+    }
+
+    .avatar-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      display: block;
+    }
+
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid var(--line);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--green);
+      text-decoration: none;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .brand-pill:hover {
+      border-color: var(--green);
+      background: var(--white);
+    }
+
+    .brand-pill img {
+      height: 18px;
+      width: auto;
+      display: block;
+    }
+
+    .profile-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-width: 720px;
+    }
+
+    .profile-name {
+      font-size: clamp(32px, 4.2vw, 44px);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+    }
+
+    .profile-bio {
+      font-size: clamp(16px, 2vw, 18.5px);
+      font-weight: 500;
+      line-height: 1.48;
+      color: var(--muted);
+    }
+
+    .profile-bio strong {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    /* 2x2 Bento Link Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .link-card {
+      position: relative;
+      display: grid;
+      grid-template-columns: 162px minmax(0, 1fr);
+      gap: 22px;
+      align-items: stretch;
+      padding: 20px;
+      border-radius: var(--radius-card);
+      text-decoration: none;
+      color: var(--ink);
+      background-color: var(--card-bg);
+      background-image:
+        linear-gradient(to right, rgba(80, 99, 51, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(80, 99, 51, 0.045) 1px, transparent 1px);
+      background-size: 26px 26px;
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow-card);
+      transition:
+        transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+        border-color 0.25s ease;
+      overflow: hidden;
+    }
+
+    .link-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-card-hover);
+      border-color: var(--green);
+    }
+
+    .link-card:focus-visible {
+      outline: 3px solid var(--green);
+      outline-offset: 3px;
+    }
+
+    /* Card 1 — Featured Dark Card (O Tear) */
+    .link-card--featured {
+      background-color: var(--dark);
+      background-image:
+        radial-gradient(circle at 88% 12%, rgba(194, 212, 158, 0.16) 0%, transparent 48%),
+        linear-gradient(to right, rgba(194, 212, 158, 0.055) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(194, 212, 158, 0.055) 1px, transparent 1px);
+      background-size: auto, 26px 26px, 26px 26px;
+      border: 1px solid var(--line-dark);
+      color: var(--white);
+      box-shadow: var(--shadow-featured);
+    }
+
+    .link-card--featured:hover {
+      border-color: var(--lime);
+      box-shadow: 0 24px 54px rgba(25, 30, 22, 0.30);
+    }
+
+    /* Editorial Cover Image */
+    .card-cover {
+      position: relative;
+      border-radius: var(--radius-cover);
+      overflow: hidden;
+      aspect-ratio: 2 / 3;
+      width: 100%;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      box-shadow: 0 8px 20px rgba(25, 30, 22, 0.09);
+      align-self: center;
+    }
+
+    .link-card--featured .card-cover {
+      background: var(--panel);
+      border-color: rgba(194, 212, 158, 0.22);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+    }
+
+    .card-cover img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .link-card:hover .card-cover img {
+      transform: scale(1.045);
+    }
+
+    /* Card Text & CTA Column */
+    .card-body {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 4px 2px;
+      min-width: 0;
+    }
+
+    .card-top {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .card-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      background: var(--green-soft);
+      color: var(--green);
+      border: 1px solid rgba(80, 99, 51, 0.18);
+    }
+
+    .link-card--featured .card-badge {
+      background: rgba(194, 212, 158, 0.16);
+      color: var(--lime);
+      border-color: rgba(194, 212, 158, 0.32);
+    }
+
+    .badge-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: currentColor;
+      flex-shrink: 0;
+    }
+
+    .card-title {
+      font-size: clamp(20px, 2.2vw, 24px);
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+    }
+
+    .link-card--featured .card-title {
+      color: var(--white);
+    }
+
+    .card-desc {
+      font-size: 14.5px;
+      font-weight: 500;
+      line-height: 1.5;
+      color: var(--muted);
+    }
+
+    .link-card--featured .card-desc {
+      color: var(--muted-dark);
+    }
+
+    .card-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      width: fit-content;
+      min-width: 172px;
+      padding: 12px 18px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      background: var(--green);
+      color: var(--white);
+      transition: background 0.2s ease, transform 0.2s ease, color 0.2s ease;
+    }
+
+    .link-card:hover .card-cta {
+      background: var(--green-hover);
+    }
+
+    .card-cta--outline {
+      background: var(--white);
+      color: var(--ink);
+      border: 1px solid var(--line-strong);
+    }
+
+    .link-card:hover .card-cta--outline {
+      background: var(--ink);
+      color: var(--white);
+      border-color: var(--ink);
+    }
+
+    .link-card--featured .card-cta {
+      background: var(--lime);
+      color: var(--dark);
+    }
+
+    .link-card--featured:hover .card-cta {
+      background: var(--lime-hover);
+    }
+
+    .cta-arrow {
+      display: inline-flex;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .link-card:hover .cta-arrow {
+      transform: translateX(4px);
+    }
+
+    /* Footer */
+    .footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 18px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+    }
+
+    .social-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .social-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--white);
+      border: 1px solid var(--line);
+      color: var(--ink);
+      text-decoration: none;
+      transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .social-btn:hover {
+      background: var(--green);
+      border-color: var(--green);
+      color: var(--white);
+      transform: translateY(-2px);
+    }
+
+    .social-btn svg {
+      width: 19px;
+      height: 19px;
+    }
+
+    .footer-meta {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .footer-email {
+      color: var(--ink);
+      font-weight: 700;
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .footer-email:hover {
+      color: var(--green);
+      border-bottom-color: var(--green);
+    }
+
+    .footer-sep {
+      color: var(--line-strong);
+    }
+
+    /* Subtle Entry Animation */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .profile {
+      animation: fadeUp 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .link-card {
+      animation: fadeUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    .link-card:nth-child(1) { animation-delay: 0.05s; }
+    .link-card:nth-child(2) { animation-delay: 0.10s; }
+    .link-card:nth-child(3) { animation-delay: 0.15s; }
+    .link-card:nth-child(4) { animation-delay: 0.20s; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .profile, .link-card { animation: none; }
+      .link-card, .card-cover img, .cta-arrow, .social-btn { transition: none; }
+    }
+
+    /* Tablet */
+    @media (max-width: 960px) {
+      .cards-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .link-card {
+        grid-template-columns: 170px minmax(0, 1fr);
+      }
+    }
+
+    /* Mobile (Instagram Link-in-Bio primary view) */
+    @media (max-width: 600px) {
+      .page {
+        padding: 32px 16px 44px;
+        gap: 24px;
+      }
+
+      .avatar-wrap {
+        width: 96px;
+        height: 96px;
+      }
+
+      .brand-pill {
+        padding: 7px 12px;
+        font-size: 11px;
+      }
+
+      .profile-bio {
+        font-size: 15.5px;
+      }
+
+      .cards-grid {
+        gap: 16px;
+      }
+
+      .link-card {
+        grid-template-columns: 112px minmax(0, 1fr);
+        gap: 15px;
+        padding: 14px;
+        border-radius: 20px;
+      }
+
+      .card-cover {
+        border-radius: 13px;
+        align-self: stretch;
+        aspect-ratio: auto;
+        min-height: 176px;
+      }
+
+      .card-cover img {
+        object-position: center 20%;
+      }
+
+      .card-body {
+        gap: 12px;
+        padding: 2px 0;
+      }
+
+      .card-top {
+        gap: 7px;
+      }
+
+      .card-badge {
+        font-size: 10px;
+        padding: 4px 8px;
+      }
+
+      .card-title {
+        font-size: 18px;
+      }
+
+      .card-desc {
+        font-size: 13px;
+        line-height: 1.44;
+      }
+
+      .card-cta {
+        width: 100%;
+        min-width: 0;
+        padding: 10px 14px;
+        font-size: 13px;
+        border-radius: 10px;
+      }
+
+      .footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+      }
+    }
+
+    /* Very Narrow Phones */
+    @media (max-width: 360px) {
+      .link-card {
+        grid-template-columns: 1fr;
+      }
+
+      .card-cover {
+        aspect-ratio: 16 / 10;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T6NHZRNZ"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <main class="page">
+    <!-- Top Profile Section -->
+    <header class="profile">
+      <div class="profile-top">
+        <div class="avatar-wrap">
+          <img src="assets/avatar-marlon.jpg" alt="Retrato de Marlon Lima, fundador da O Tear">
+        </div>
+        <a class="brand-pill" href="https://otear.com.br/" target="_blank" rel="noopener noreferrer">
+          <img src="assets/logo-otear.png" alt="Logo O Tear">
+          <span>O Tear · Metodologia TEAR</span>
+        </a>
+      </div>
+
+      <div class="profile-copy">
+        <h1 class="profile-name">Marlon Lima</h1>
+        <p class="profile-bio">
+          Fundador da <strong>O Tear</strong>. Tire sua empresa do modo artesanal e coloque <strong>agentes de IA rodando em 14 dias</strong> — vendas, atendimento, pós-venda e financeiro.
+        </p>
+      </div>
+    </header>
+
+    <!-- 2x2 Visual Cards Grid -->
+    <section class="cards-grid" aria-label="Links principais de Marlon Lima e O Tear">
+      <!-- Card 1: Priority #1 — Featured Dark -->
+      <a class="link-card link-card--featured" href="https://otear.com.br/" target="_blank" rel="noopener noreferrer">
+        <div class="card-cover">
+          <img src="assets/capa-otear.jpg" alt="O Tear — Operação com Agentes de IA" width="640" height="960" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-top">
+            <span class="card-badge"><span class="badge-dot"></span>Destaque · Método TEAR</span>
+            <h2 class="card-title">O Tear — Agentes de IA</h2>
+            <p class="card-desc">
+              Implementação Done-For-You para industrializar vendas, atendimento 24/7, pós-venda e caixa com 1ª entrega em até 14 dias.
+            </p>
+          </div>
+          <span class="card-cta">
+            <span>Conhecer a O Tear</span>
+            <span class="cta-arrow" aria-hidden="true">→</span>
+          </span>
+        </div>
+      </a>
+
+      <!-- Card 2: Diagnóstico Engrenagem TEAR -->
+      <a class="link-card" href="https://otear.com.br/diagnostico-engrenagem.html" target="_blank" rel="noopener noreferrer">
+        <div class="card-cover">
+          <img src="assets/capa-diagnostico.jpg" alt="Diagnóstico Engrenagem TEAR interativo" width="640" height="960" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-top">
+            <span class="card-badge"><span class="badge-dot"></span>Gratuito · Interativo</span>
+            <h2 class="card-title">Diagnóstico Engrenagem TEAR</h2>
+            <p class="card-desc">
+              Avalie as 16 competências da sua operação, descubra seu Índice TEAR (0 a 100%) e veja onde o modo artesanal drena margem.
+            </p>
+          </div>
+          <span class="card-cta">
+            <span>Fazer diagnóstico</span>
+            <span class="cta-arrow" aria-hidden="true">→</span>
+          </span>
+        </div>
+      </a>
+
+      <!-- Card 3: YouTube -->
+      <a class="link-card" href="https://www.youtube.com/@marlonlima_ia" target="_blank" rel="noopener noreferrer">
+        <div class="card-cover">
+          <img src="assets/capa-youtube.jpg" alt="Canal do YouTube Marlon Lima IA" width="640" height="960" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-top">
+            <span class="card-badge">Aulas · Semanal</span>
+            <h2 class="card-title">YouTube · Marlon Lima IA</h2>
+            <p class="card-desc">
+              Aulas práticas, arquiteturas reais e bastidores de agentes de IA e automações rodando em empresas de verdade.
+            </p>
+          </div>
+          <span class="card-cta card-cta--outline">
+            <span>Assistir no YouTube</span>
+            <span class="cta-arrow" aria-hidden="true">→</span>
+          </span>
+        </div>
+      </a>
+
+      <!-- Card 4: WhatsApp / Agendar Call -->
+      <a class="link-card" href="https://wa.me/5521982237210?text=Ol%C3%A1!%20Vim%20pelo%20link%20da%20bio%20e%20quero%20agendar%20meu%20Diagn%C3%B3stico%20TEAR." target="_blank" rel="noopener noreferrer">
+        <div class="card-cover">
+          <img src="assets/capa-whatsapp.jpg" alt="Agendar Diagnóstico TEAR no WhatsApp" width="640" height="960" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-top">
+            <span class="card-badge">1 Call · 30 min</span>
+            <h2 class="card-title">Falar com a O Tear no WhatsApp</h2>
+            <p class="card-desc">
+              Prefere ir direto ao ponto? Agende seu Diagnóstico Engrenagem TEAR ao vivo e tire dúvidas direto com nossa equipe.
+            </p>
+          </div>
+          <span class="card-cta">
+            <span>Chamar no WhatsApp</span>
+            <span class="cta-arrow" aria-hidden="true">→</span>
+          </span>
+        </div>
+      </a>
+    </section>
+
+    <!-- Footer with Socials & Email -->
+    <footer class="footer">
+      <div class="social-row" aria-label="Redes sociais">
+        <a class="social-btn" href="https://www.instagram.com/useotear/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da O Tear">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+        <a class="social-btn" href="https://www.linkedin.com/in/marlonlima-ia/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Marlon Lima">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+            <rect x="2" y="9" width="4" height="12"></rect>
+            <circle cx="4" cy="4" r="2"></circle>
+          </svg>
+        </a>
+        <a class="social-btn" href="https://www.youtube.com/@marlonlima_ia" target="_blank" rel="noopener noreferrer" aria-label="YouTube de Marlon Lima">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+            <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+          </svg>
+        </a>
+        <a class="social-btn" href="https://wa.me/5521982237210" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp da O Tear">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+          </svg>
+        </a>
+      </div>
+
+      <div class="footer-meta">
+        <a class="footer-email" href="mailto:contato@otear.com.br">contato@otear.com.br</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <span>© 2026 Marlon Lima · O Tear</span>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
